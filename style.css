@@ -1,0 +1,109 @@
+*{
+    padding:0;
+    margin:0;
+    
+    
+
+}
+body{
+    background: #222;
+    color:#fff;
+    font-family: system-ui ;
+}
+
+.crud{
+    width: 80%;
+    margin: auto;
+
+}
+
+.head{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+input{
+    width: 100%;
+    height: 30px;
+    outline: non;   /* foccus  dyail input makaybanch dak etar */
+    border: none;
+    background: #111;
+    margin: 4px 0;
+    border-radius: 4px;
+    padding: 4px;
+    color: #fff;
+
+}
+
+input:focus{
+    background:#000;
+    transform: scale(1.1);        /*nput min twta aliha tkbar */
+}
+
+.price  input{     /*tos les input li  f div price :  price  |taxes |ads |discount | Total*/
+    width: 20%;      
+}
+
+#total {
+    background: #a00d02;
+    padding: 5px 2px;
+    border-radius: 4px;
+}
+
+#total::before{  /*  total : en html : 512  |  mais fcss golnalo ktb total */
+    content: 'total:';
+}
+
+button{
+    width: 100%;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    background-color: #310044;
+    color: #fff;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+button:hover{
+    background-color: #51045f;
+    letter-spacing: 1.5px;    /*espace entre les caractaire */ 
+
+}
+
+/*  output M    */
+.btnSearch{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+/* button de deletee all qui par javascript */
+#deleteAll {
+    margin: 20px 0;
+
+}
+
+/*------------------------------------------- */
+.btnSearch button{
+    width: 45%;
+}
+
+/* delett all en fait java script  */
+
+/*   affichage de table    */
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+
+}
+
+table  th {
+    text-transform: uppercase;
+}
+
+th,td{
+    padding: 5px;
+}
+
